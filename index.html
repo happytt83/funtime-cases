@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100b19">
+<title>FUNTIME CASES</title>
+<style>
+:root{--bg:#100b19;--panel:#1b1429;--line:#493263;--purple:#a56bff;--cyan:#62e4ff;--text:#f7f2ff;--muted:#c0b5d1}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#49276d 0,transparent 55%),var(--bg);color:var(--text);font-family:system-ui,Arial,sans-serif}
+.wrap{width:min(980px,92%);margin:auto}.top{padding:52px 0 30px;text-align:center}.eyebrow{color:var(--cyan);letter-spacing:4px;font-size:12px;font-weight:800}.logo{font-size:clamp(42px,9vw,82px);font-weight:1000;letter-spacing:2px;line-height:1.05;text-shadow:0 0 28px #a56bff88}.sub{color:var(--muted);max-width:620px;margin:18px auto;line-height:1.65}
+.panel{background:linear-gradient(145deg,#241a36,#171020);border:1px solid var(--line);border-radius:22px;padding:24px;margin:18px 0;box-shadow:0 16px 50px #0005}
+h2{margin:0 0 16px;font-size:23px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}.crate{background:#ffffff08;border:1px solid #ffffff19;border-radius:16px;text-align:center;padding:20px 10px}.emoji{font-size:35px;display:block;margin-bottom:8px}.crate b{display:block}.crate small{display:block;color:var(--muted);margin-top:5px}
+.downloads{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.download{display:block;text-decoration:none;text-align:center;padding:16px;border-radius:14px;background:linear-gradient(90deg,var(--cyan),#a9f4ff);color:#110d1a;font-weight:900}.download.alt{background:linear-gradient(90deg,#9b61ef,#d0aaff)}.download.disabled{opacity:.45;pointer-events:none}
+.note{font-size:13px;color:var(--muted);line-height:1.6}.steps{color:var(--muted);line-height:1.8;padding-left:22px}footer{text-align:center;color:#8e829f;padding:28px 0 38px;font-size:12px}
+.pill{display:inline-block;border:1px solid #7652a0;color:#d9c4ff;border-radius:99px;padding:6px 12px;font-size:12px;font-weight:700}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="top">
+<div class="eyebrow">MINECRAFT BEDROCK ADD-ON</div>
+<div class="logo">FUNTIME<br>CASES</div>
+<p class="sub">Открывай кейсы, собирай награды и испытай удачу. Добро пожаловать на страницу нашего аддона!</p>
+<span class="pill">ТЕСТОВАЯ ВЕРСИЯ 0.1.0</span>
+</header>
+<section class="panel">
+<h2>🎁 Выбери свой кейс</h2>
+<div class="grid">
+<div class="crate"><span class="emoji">🟤</span><b>Стартовый</b><small>Первые награды</small></div>
+<div class="crate"><span class="emoji">🔷</span><b>Небесный</b><small>Редкие ресурсы</small></div>
+<div class="crate"><span class="emoji">🔮</span><b>Мистический</b><small>Необычная добыча</small></div>
+<div class="crate"><span class="emoji">✨</span><b>Божественный</b><small>Ценные награды</small></div>
+<div class="crate"><span class="emoji">👑</span><b>Императорский</b><small>Особые призы</small></div>
+</div>
+</section>
+<section class="panel">
+<h2>⬇ Скачать аддон</h2>
+<p class="note">Для установки скачай оба набора. Если файл не открывается автоматически, попробуй открыть его через файловый менеджер с помощью Minecraft.</p>
+<div class="downloads">
+<div><a class="download" href="FuntimeCases_BP.mcpack" download>Скачать BP</a><p class="note">Behavior Pack — логика аддона</p></div>
+<div><a class="download alt" href="FuntimeCases_RP.mcpack" download>Скачать RP</a><p class="note">Resource Pack — ресурсы и иконки</p></div>
+</div>
+</section>
+<section class="panel">
+<h2>📲 Как установить</h2>
+<ol class="steps">
+<li>Скачай BP и RP по отдельности.</li>
+<li>Открой каждый файл через Minecraft, если Android предлагает такой вариант.</li>
+<li>В настройках мира активируй Behavior Pack и Resource Pack.</li>
+<li>Проверь аддон в тестовом мире.</li>
+</ol>
+</section>
+<section class="panel">
+<h2>⚠️ Важно</h2>
+<p class="note">Это ранняя тестовая сборка. Перед игрой в основном мире проверь её в отдельном мире. В версии 0.1.0 размещённые кейсы пока не сохраняют своё положение после перезапуска мира; анимация рулетки и магазин ключей ещё не реализованы.</p>
+</section>
+<footer>FUNTIME CASES · Неофициальный фанатский проект</footer>
+</main>
+</body>
+</html>
